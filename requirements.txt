@@ -1,1 +1,3 @@
+# requirements.txt
+
 # This project only uses base R, no extra packages required

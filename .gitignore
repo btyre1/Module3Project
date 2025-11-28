@@ -1,3 +1,6 @@
+# .gitignore
+
+# Ignore Mac system files and R environment files
 .DS_Store
 sandbox.R
 /renv
